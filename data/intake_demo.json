@@ -1,0 +1,28 @@
+{
+  "_note": "SYNTHETIC DEMO DATA ONLY. Every value is invented. See Intake_Questionnaire_I-129.md (appendix).",
+  "petition": {
+    "company_name": "Example Robotics Test Co.",
+    "street": "100 Sample Street",
+    "unit_type": "ste",
+    "unit_number": "5",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "daytime_phone": "2125550100",
+    "email": "",
+    "fein": "000000000",
+    "nonprofit": false,
+    "classification": "H-1B",
+    "basis": "new",
+    "receipt_number": "None",
+    "requested_action": "A",
+    "workers": "1"
+  },
+  "beneficiaries": {
+    "synthetic_passports_test_set/passport_01_clean.jpg": {"in_us": true, "date_of_last_arrival": "08/15/2025", "i94_number": "00000000001", "current_status": "F1", "status_expires": "D/S"},
+    "synthetic_passports_test_set/passport_02_rotated.jpg": {"in_us": false},
+    "synthetic_passports_test_set/passport_03_blurred.jpg": {"in_us": true, "date_of_last_arrival": "01/10/2025", "i94_number": "00000000002", "current_status": "F1", "status_expires": "D/S"},
+    "synthetic_passports_test_set/passport_04_noisy.jpg": {"in_us": false},
+    "synthetic_passports_test_set/passport_05_lowlight.jpg": {"in_us": true, "date_of_last_arrival": "09/01/2024", "i94_number": "00000000003", "current_status": "F1", "status_expires": "D/S"}
+  }
+}
