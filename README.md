@@ -9,7 +9,8 @@ data off the device.
 
 ## Run
 ```
-pip3 install pypdf pytesseract opencv-python-headless numpy   # plus Tesseract: brew install tesseract
+brew install tesseract
+python3 -m pip install -r requirements.txt
 python3 run.py                     # open http://127.0.0.1:8129
 python3 tests/seeded_typos.py      # the safeguard proof
 ```

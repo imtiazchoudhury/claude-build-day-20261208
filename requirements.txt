@@ -1,0 +1,4 @@
+pypdf>=5
+pytesseract>=0.3.10
+opencv-python-headless>=4.8
+numpy>=1.24
